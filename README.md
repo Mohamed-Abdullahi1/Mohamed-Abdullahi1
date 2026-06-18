@@ -5,6 +5,13 @@ DevOps Engineer · Cloud Infrastructure · Kubernetes · Automation
 </p>
 
 <p align="center">
+
+<a href="https://www.linkedin.com/in/mohamed-abdullahi-28345231a/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+</p>
+
+<p align="center">
 Focused on building reliable infrastructure, improving deployment workflows and understanding how systems behave under real operational conditions.
 </p>
 
@@ -88,9 +95,3 @@ Production-style ECS microservices platform with event-driven architecture and z
 - Cloud networking and security architecture
 - Scalable deployment workflows and rollback strategies
 
----
-
-## 🔗 Connect
-
-- LinkedIn: https://www.linkedin.com/in/mohamed-abdullahi-28345231a/
-- GitHub: https://github.com/Mohamed-Abdullahi1
