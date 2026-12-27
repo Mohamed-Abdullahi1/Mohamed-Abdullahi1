@@ -86,4 +86,6 @@ Production-style AWS ECS Fargate deployment focused on secure networking, HTTPS 
 
 ## 📈 GitHub Activity
 
-[![Mohamed's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Mohamed-Abdullahi1&theme=github-compact&hide_border=true&area=true)](https://github.com/Mohamed-Abdullahi1)
+<p align="center">
+  <img src="https://ghchart.rshah.org/2196f3/Mohamed-Abdullahi1" alt="Mohamed's GitHub contribution graph" />
+</p>
