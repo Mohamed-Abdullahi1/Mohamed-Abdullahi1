@@ -5,7 +5,6 @@ DevOps Engineer · Cloud Infrastructure · Kubernetes · Automation
 </p>
 
 <p align="center">
-
 <a href="https://www.linkedin.com/in/mohamed-abdullahi-28345231a/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
@@ -75,23 +74,16 @@ Production-style AWS ECS Fargate deployment focused on secure networking, HTTPS 
 
 ---
 
-### URL Shortener Platform *(In Progress)*
+## 📚 Currently Exploring
 
-Production-style ECS microservices platform with event-driven architecture and zero-downtime deployment workflows.
-
-- ECS Fargate services behind an Application Load Balancer and AWS WAF
-- SQS-based asynchronous event processing architecture
-- Redis caching layer with PostgreSQL analytics backend
-- Private subnet architecture without NAT Gateways
-- CI/CD deployment workflows with rollback protection
+- Kubernetes platform engineering with AWS EKS
+- GitOps deployment workflows using ArgoCD
+- Secure GitHub Actions CI/CD pipelines
+- Cloud networking and observability
+- Deployment reliability, rollback strategies and operational practices
 
 ---
 
-## 📚 Currently Exploring
+## 📈 GitHub Activity
 
-- Kubernetes platform engineering
-- Distributed systems and event-driven architectures
-- Observability and monitoring practices
-- Cloud networking and security architecture
-- Scalable deployment workflows and rollback strategies
-
+[![Mohamed's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Mohamed-Abdullahi1&theme=github-compact&hide_border=true&area=true)](https://github.com/Mohamed-Abdullahi1)
