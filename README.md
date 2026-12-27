@@ -82,10 +82,3 @@ Production-style AWS ECS Fargate deployment focused on secure networking, HTTPS 
 - Cloud networking and observability
 - Deployment reliability, rollback strategies and operational practices
 
----
-
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/2196f3/Mohamed-Abdullahi1" alt="Mohamed's GitHub contribution graph" />
-</p>
